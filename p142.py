@@ -1,0 +1,23 @@
+from numpy import random
+import numpy as np
+import matplotlib.pyplot as plt
+arr1=random.choice(range(1,21),size=(3,3))
+print(arr1)
+arr2=random.choice(range(1,21),size=(3,3))
+print(arr2)
+print(f"Sum of matrix:\n{arr1+arr2}")
+print(f"Mean:{arr1.mean()}")
+print(f"Standard Deviation:{np.std(arr1)}")
+print(f"Multiplication by 3:\n{arr1*3}")
+print(f"Dot Product:\n{arr1.dot(arr2)}")
+x=np.arange(0,2*np.pi,0.1)
+y=np.sin(x)
+z=np.cos(x)
+plt.plot(x,y,linestyle='solid',label='sin x')
+plt.plot(x,z,linestyle='dashed',label='cos x')
+plt.xlabel('0 to 2pi')
+plt.ylabel('sin x and cos x')
+plt.xticks([0,np.pi/2,np.pi,3*(np.pi/2),2*np.pi])
+plt.title("sin x and cos x graph")
+plt.legend()
+plt.show()
